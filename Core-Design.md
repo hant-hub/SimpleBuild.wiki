@@ -1,6 +1,8 @@
 SimpleBuild is built around an immediate mode style API which is
 converted to a command list that can be executed in parallel.
 
+# sb_BUILD
+
 All scripts begin with `sb_BUILD`. This macro initializes the command list,
 and will enable auto rebuild, which detects updates in the build script
 and will automatically rebuild it.
