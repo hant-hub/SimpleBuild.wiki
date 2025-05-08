@@ -26,7 +26,7 @@ On display are two core macros used by SimpleBuild. All SimpleBuild scripts star
 `sb_BUILD(argc, argv)`. This wrapper macro is used to initialize the build script and
 when it exits it runs all the queued commands.
 
-The `sb_Build` macro can also be replaced with `sb_build_start()`, `sb_build_end()`, and `sb_autobuild`.
+The `sb_BUILD` macro can also be replaced with `sb_build_start()`, `sb_build_end()`, and `sb_autobuild`.
 
 The second core macro is the `sb_EXEC` macro. This marks the beginning of executable specific sections.
 Within the braces you can add files, headers, options, libraries, and enable options like generating a compile_commands.json
