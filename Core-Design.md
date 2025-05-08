@@ -26,3 +26,22 @@ int main(int argc, char* argv[]) {
 }
 ```
 
+## sb_CMD
+
+The next core macro is the `sb_CMD` macro. Other macros like `sb_EXEC` are just wrappers
+that call `sb_CMD` and perform additional tasks.
+
+Here is an example of compiling a program using the `sb_CMD` macro.
+
+```c
+int main(int argc, char* argv[]) {
+    sb_BUILD() {
+        sb_CMD() {
+            sb_cmd_main("gcc");
+            sb_cmd_arg("main.c");
+            sb_cmd_opt("o");
+            sb_cmd_arg("app");
+        }
+    }
+}
+```
